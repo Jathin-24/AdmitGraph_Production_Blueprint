@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "routes": [
+    { "src": "/(.*)", "dest": "/frontend/$1" }
+  ],
+  "crons": []
+}
